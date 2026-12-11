@@ -1,3 +1,33 @@
+# SupeRR Selector — Rajasthan Royals Squad Analytics
+
+**Sports data science · Context-adjusted pressure scoring · Candidate reliability analysis**
+
+A documented candidate model for identifying high-pressure T20 performances and exploring Rajasthan Royals squad fit. It is not a validated causal clutch model or a prediction of auction outcomes.
+
+## Architecture at a glance
+
+```mermaid
+flowchart TD
+ A[Six organizer CSVs] --> B[Schema and delivery QA]
+ B --> C[Pre-ball pressure features]
+ C --> D[Historical contextual expectations]
+ D --> E[Adjusted player impact]
+ E --> F[Shrinkage and sensitivity analysis]
+ F --> G[Candidate rankings]
+ G --> H[Squad fit and dashboard]
+```
+
+## Explore the work
+
+- [Full methodology and equation register](SupeRR_Selector_Complete_Project_README.md)
+- [Methodology and auction-fit report](SupeRR_Selector_RR_IPL_2027_Methodology_and_Auction_Fit.pdf)
+- [Power BI dashboard kit](SupeRR_RR_2027_PowerBI_Dashboard_Kit)
+- [Quality checks](phase1_step14_scoring_qa.py) · [Feature refinement](phase2_refine.py) · [Sensitivity analysis](run_phase3.py)
+
+The original detailed documentation is retained below for completeness. The diagram is based on that documentation, not a new execution of the model.
+
+<details><summary>Detailed technical documentation</summary>
+
 # SupeRR Selector Season 2 — Complete Project README
 
 **Project:** Pressure-reliable T20 player identification and Rajasthan Royals (RR) IPL 2027 squad-fit analysis  
@@ -686,3 +716,6 @@ This **checks file shape and uniqueness**, not model correctness or player eligi
 - **RR squad fit:** Qualitative scouting interpretation using the existing 2026 RR reference profile, not confirmed IPL 2027 contracts.
 - **Championship benchmark:** Descriptive historical phase aggregates for the 2022–2026 winning franchises, not controlled evidence of title causation.
 - **Use in a hackathon submission:** Treat the current rank lists as **supported but provisional recommendations**. Disclose dataset scoring limits, eligibility filtering, candidate-pool restriction, uncertainty and auction availability. Do not claim a completed native PBIX, live dashboard URL, exact win-probability model or fully reproducible single-command pipeline.
+
+
+</details>
