@@ -4,6 +4,12 @@
 
 A documented candidate model for identifying high-pressure T20 performances and exploring Rajasthan Royals squad fit. It is not a validated causal clutch model or a prediction of auction outcomes.
 
+## Try a sensitivity check
+
+[Open the dashboard source](SupeRR_RR_2027_PowerBI_Dashboard_Kit/RR_2027_Interactive_Dashboard.html) and download the HTML to explore it locally. For a code review, start at `rankings` in `run_phase3.py`. Hold the role and minimum match count fixed. Compare the default 0.55 cutoff with a stricter threshold. If a player moves sharply, inspect how many deliveries still qualify before interpreting the rank.
+
+The scripts expect intermediate files under `/mnt/data`. The existing report and dashboard can be read without regenerating those files.
+
 ## Architecture at a glance
 
 ```mermaid
@@ -719,3 +725,5 @@ This **checks file shape and uniqueness**, not model correctness or player eligi
 
 
 </details>
+
+[Lokesh Kanna Rajaram](https://github.com/Lokeshkanna7) · [LinkedIn](https://www.linkedin.com/in/lokeshkannarajaram/) · [Portfolio](https://lokeshkanna7.github.io/Lokesh-kanna-rajaram/)
